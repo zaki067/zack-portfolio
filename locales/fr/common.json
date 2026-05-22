@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "projects": "Projets",
+    "services": "Services",
+    "contact": "Contact",
+    "downloadCV": "Télécharger CV"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "name": "Zakaria Boubkeraoui",
+    "title": "Marketeur Digital Junior",
+    "titleAnd": "&",
+    "titleSecond": "Créateur de Contenu",
+    "subtitle": "Passionné par la narration visuelle, le montage vidéo et le contenu créatif qui laisse une impression durable.",
+    "cta1": "Voir les Projets",
+    "cta2": "Me Contacter",
+    "scrollDown": "Défiler"
+  },
+  "about": {
+    "title": "À Propos",
+    "label": "Mon Histoire",
+    "bio": "Je m'appelle Zakaria Boubkeraoui, Marketeur Digital Junior et Créateur de Contenu passionné par la narration visuelle, le montage vidéo et le contenu créatif. Expert en création de contenu, photographie, design et médias fitness, j'utilise des outils comme Canva, CapCut, InShot, PicsArt et Meitu pour créer des visuels authentiques et esthétiques.",
+    "stats": {
+      "projects": "Projets",
+      "skills": "Compétences",
+      "tools": "Outils",
+      "experience": "Ans d'Exp."
+    },
+    "skillsTitle": "Mes Compétences",
+    "skills": {
+      "videoEditing": "Montage Vidéo",
+      "contentCreation": "Création de Contenu",
+      "canvaDesign": "Design Canva",
+      "photography": "Photographie",
+      "socialMedia": "Marketing Réseaux Sociaux",
+      "branding": "Branding",
+      "capcut": "CapCut",
+      "inshot": "InShot",
+      "picsart": "PicsArt",
+      "meitu": "Meitu"
+    }
+  },
+  "projects": {
+    "title": "Mes Projets",
+    "label": "Portfolio",
+    "all": "Tous",
+    "videoEditing": "Montage Vidéo",
+    "design": "Design",
+    "presentations": "Présentations",
+    "branding": "Marque Personnelle",
+    "viewProject": "Voir le Projet",
+    "tools": "Outils Utilisés",
+    "year": "Année",
+    "close": "Fermer"
+  },
+  "services": {
+    "title": "Mes Services",
+    "label": "Ce Que Je Fais",
+    "items": {
+      "videoEditing": {
+        "title": "Montage Vidéo",
+        "description": "Montage vidéo professionnel avec transitions cinématographiques, étalonnage des couleurs et motion graphics."
+      },
+      "contentCreation": {
+        "title": "Création de Contenu",
+        "description": "Création de contenu authentique et engageant adapté à votre voix de marque sur toutes les plateformes."
+      },
+      "socialMedia": {
+        "title": "Design Réseaux Sociaux",
+        "description": "Graphiques accrocheurs, publications et stories conçus avec Canva et PicsArt pour renforcer votre présence."
+      },
+      "branding": {
+        "title": "Marque Personnelle",
+        "description": "Construction d'une identité de marque personnelle cohérente et mémorable qui résonne avec votre audience."
+      },
+      "presentations": {
+        "title": "Présentations Créatives",
+        "description": "Présentations magnifiques et professionnelles qui communiquent vos idées clairement et avec impact."
+      }
+    },
+    "cta": "Prendre Contact"
+  },
+  "contact": {
+    "title": "Connectons-nous",
+    "label": "Me Contacter",
+    "subtitle": "Vous avez un projet en tête? Créons quelque chose d'extraordinaire ensemble.",
+    "form": {
+      "name": "Votre Nom",
+      "email": "Votre Email",
+      "subject": "Sujet",
+      "message": "Votre Message",
+      "send": "Envoyer le Message",
+      "sending": "Envoi...",
+      "success": "Message envoyé avec succès!",
+      "error": "Une erreur s'est produite. Veuillez réessayer."
+    },
+    "info": {
+      "email": "Email",
+      "social": "Suivez-moi",
+      "location": "Localisation",
+      "locationValue": "Maroc"
+    }
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "madeWith": "Fait avec passion"
+  }
+}

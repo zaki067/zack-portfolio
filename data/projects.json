@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Fitness Brand Reel",
+    "category": "Video Editing",
+    "description": "A high-energy fitness brand promotional reel with dynamic transitions, color grading, and motivational overlays. Created for a local gym to boost their Instagram presence.",
+    "thumbnail": "/images/projects/project-1.jpg",
+    "media": "/images/projects/project-1.jpg",
+    "tools": ["CapCut", "InShot", "PicsArt"],
+    "year": "2024"
+  },
+  {
+    "id": 2,
+    "title": "Personal Brand Identity",
+    "category": "Personal Branding",
+    "description": "A complete personal brand identity design including logo concepts, color palette, typography system, and social media templates for a lifestyle influencer.",
+    "thumbnail": "/images/projects/project-2.jpg",
+    "media": "/images/projects/project-2.jpg",
+    "tools": ["Canva", "PicsArt", "Meitu"],
+    "year": "2024"
+  },
+  {
+    "id": 3,
+    "title": "Social Media Campaign",
+    "category": "Design",
+    "description": "A cohesive social media design campaign with 20+ custom-designed posts, stories, and highlight covers for an e-commerce fashion brand.",
+    "thumbnail": "/images/projects/project-3.jpg",
+    "media": "/images/projects/project-3.jpg",
+    "tools": ["Canva", "PicsArt"],
+    "year": "2024"
+  },
+  {
+    "id": 4,
+    "title": "Business Pitch Deck",
+    "category": "Presentations",
+    "description": "A premium business pitch deck with 25 slides, data visualizations, and cinematic design for a tech startup seeking investment.",
+    "thumbnail": "/images/projects/project-4.jpg",
+    "media": "/images/projects/project-4.jpg",
+    "tools": ["Canva"],
+    "year": "2023"
+  },
+  {
+    "id": 5,
+    "title": "Lifestyle Photography Edit",
+    "category": "Design",
+    "description": "A series of lifestyle photography edits with consistent color grading, skin retouching, and aesthetic filters for an Instagram portfolio.",
+    "thumbnail": "/images/projects/project-5.jpg",
+    "media": "/images/projects/project-5.jpg",
+    "tools": ["Meitu", "PicsArt", "Canva"],
+    "year": "2024"
+  },
+  {
+    "id": 6,
+    "title": "YouTube Intro Animation",
+    "category": "Video Editing",
+    "description": "A 10-second cinematic YouTube channel intro with logo animation, particle effects, and professional sound design.",
+    "thumbnail": "/images/projects/project-6.jpg",
+    "media": "/images/projects/project-6.jpg",
+    "tools": ["CapCut", "InShot"],
+    "year": "2023"
+  },
+  {
+    "id": 7,
+    "title": "Instagram Growth Strategy",
+    "category": "Personal Branding",
+    "description": "A comprehensive Instagram growth strategy including content calendar, hashtag research, profile optimization, and engagement tactics.",
+    "thumbnail": "/images/projects/project-7.jpg",
+    "media": "/images/projects/project-7.jpg",
+    "tools": ["Canva", "PicsArt"],
+    "year": "2024"
+  },
+  {
+    "id": 8,
+    "title": "Product Launch Presentation",
+    "category": "Presentations",
+    "description": "An immersive product launch presentation with 3D mockups, animated infographics, and storytelling structure for a skincare brand.",
+    "thumbnail": "/images/projects/project-8.jpg",
+    "media": "/images/projects/project-8.jpg",
+    "tools": ["Canva"],
+    "year": "2024"
+  }
+]

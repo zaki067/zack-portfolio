@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "services": "Services",
+    "contact": "Contact",
+    "downloadCV": "Download CV"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Zakaria Boubkeraoui",
+    "title": "Junior Digital Marketer",
+    "titleAnd": "&",
+    "titleSecond": "Content Creator",
+    "subtitle": "Passionate about visual storytelling, video editing, and creative content that leaves a lasting impression.",
+    "cta1": "View Projects",
+    "cta2": "Contact Me",
+    "scrollDown": "Scroll Down"
+  },
+  "about": {
+    "title": "About Me",
+    "label": "My Story",
+    "bio": "My name is Zakaria Boubkeraoui, a Junior Digital Marketer and Content Creator passionate about visual storytelling, video editing, and creative content. Skilled in content creation, photography, design, and fitness-related media, I use tools like Canva, CapCut, InShot, PicsArt, and Meitu to create authentic and aesthetic visuals. My creativity, consistency, and fast learning mindset help me turn ideas into impactful content inspired by both digital media and fitness.",
+    "stats": {
+      "projects": "Projects",
+      "skills": "Skills",
+      "tools": "Tools",
+      "experience": "Years Exp."
+    },
+    "skillsTitle": "My Skills",
+    "skills": {
+      "videoEditing": "Video Editing",
+      "contentCreation": "Content Creation",
+      "canvaDesign": "Canva Design",
+      "photography": "Photography",
+      "socialMedia": "Social Media Marketing",
+      "branding": "Branding",
+      "capcut": "CapCut",
+      "inshot": "InShot",
+      "picsart": "PicsArt",
+      "meitu": "Meitu"
+    }
+  },
+  "projects": {
+    "title": "My Projects",
+    "label": "Portfolio",
+    "all": "All",
+    "videoEditing": "Video Editing",
+    "design": "Design",
+    "presentations": "Presentations",
+    "branding": "Personal Branding",
+    "viewProject": "View Project",
+    "tools": "Tools Used",
+    "year": "Year",
+    "close": "Close"
+  },
+  "services": {
+    "title": "My Services",
+    "label": "What I Do",
+    "items": {
+      "videoEditing": {
+        "title": "Video Editing",
+        "description": "Professional video editing with cinematic transitions, color grading, and motion graphics using CapCut, InShot, and more."
+      },
+      "contentCreation": {
+        "title": "Content Creation",
+        "description": "Crafting authentic, engaging content tailored to your brand voice across all social media platforms."
+      },
+      "socialMedia": {
+        "title": "Social Media Design",
+        "description": "Eye-catching graphics, posts, stories, and reels designed with Canva and PicsArt to boost your online presence."
+      },
+      "branding": {
+        "title": "Personal Branding",
+        "description": "Building a cohesive, memorable personal brand identity that resonates with your target audience."
+      },
+      "presentations": {
+        "title": "Creative Presentations",
+        "description": "Stunning, professional presentations that communicate your ideas clearly and leave a powerful visual impact."
+      }
+    },
+    "cta": "Get In Touch"
+  },
+  "contact": {
+    "title": "Let's Connect",
+    "label": "Contact Me",
+    "subtitle": "Have a project in mind? Let's create something extraordinary together.",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "subject": "Subject",
+      "message": "Your Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Something went wrong. Please try again."
+    },
+    "info": {
+      "email": "Email",
+      "social": "Follow Me",
+      "location": "Location",
+      "locationValue": "Morocco"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "madeWith": "Made with passion"
+  }
+}
